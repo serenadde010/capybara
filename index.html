@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capybara</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="top-buttons">
+            <button class="top-btn" id="themeToggle">
+                <img id="themeIcon" src="lights.png" alt="Theme">
+            </button>
+            <button class="top-btn" id="musicToggle">
+                <img id="musicIcon" src="song2 s.png" alt="Music">
+            </button>
+        </div>
+        <div class="title">
+            <h1>hi! <span class="accent">i'm seren</span></h1>
+            <p>developer, student, and designer</p>
+        </div>
+        <div class="menu">
+            <nav>
+                <div class="menu-item">
+                    <button onclick="openAbout()"><img src="abouts.png" alt="About" id="aboutIcon"></button>
+                    <span>about</span>
+                </div>
+                <div class="menu-item">
+                    <button onclick="openLinks()"><img src="linkss.png" alt="Links" id="linksIcon"></button>
+                    <span>links</span>
+                </div>
+                <div class="menu-item">
+                    <button onclick="openWork()"><img src="works.png" alt="Work" id="workIcon"></button>
+                    <span>work</span>
+                </div>
+                <div class="menu-item">
+                    <button onclick="openFaq()"><img src="faqs.png" alt="Faq" id="faqIcon"></button>
+                    <span>faq</span>
+                </div>
+                <div class="menu-item">
+                    <button onclick="openContact()"><img src="contacts.png" alt="Contact" id="contactIcon"></button>
+                    <span>contact</span> 
+                </div>
+                <div class="menu-item">
+                    <button onclick="openStar()"><img src="stars.png" alt="Star" id="starIcon"></button>
+                    <span>star</span>
+                </div>
+            </nav>
+        </div>
+        <small>© 2026 Busker — Made by Serenáde.</small>
+        <div class="capybara">
+            <img src="capy1.png" id="capyPhoto" onclick="changeCapy()">
+        </div>
+    </div>
+    <div class="overlay"></div>
+    <div class="window" id="aboutWindow">
+        <div class="drag-handle"></div>
+        <div class="window-header">
+            <h2>about</h2>
+            <button class="back-btn" onclick="closeWindows()">
+            ← back</button>
+        </div>
+        <div class="window-content">
+            <div class="profile">
+                <img src="download.jpg" class="profile">
+            </div>
+            <div class="name">
+                <h1>Serenáde</h1>
+                <h2>A. N. Fatahillah</h2>
+            </div>
+            <div class="moreAbout">
+                <p>indonesian student, illustrator, and <u>future professional</u> animator.</p>
+                <p>hi! i'm Serenáde, an indonesian student, aspiring animator, and web developer with a passion for creativity and technology. i enjoy...</p>
+                <p>● creating simple web applications, such as calculators, to-do lists, and other interactive projects.</p>
+                <p>● making hand-drawn illustrations and animations.</p>
+                <p>● creating videos about the things i love and find interesting.</p>
+                <p>● editing videos and experimenting with different editing styles.</p>
+            </div>
+            <div class="interesting">
+                <div class="topic"><h2>OTHER INTERESTS</h2></div>
+                <p>● game development.</p>
+                <p>● music!</p>
+                <p>● Mobile Legends, and simulation game.</p>
+                <p>● drawing, and math.</p>
+            </div>
+            <div class="language">
+                <div class="topic"><h2>LANGUAGE PROFICIENCY</h2></div>
+                <p>i speak indonesian with native proficiency, english at a conversational level, and have a basic understanding of local indonesian languages.</p>
+            </div>
+        </div>
+    </div>
+    <div class="window" id="linksWindow">
+        <div class="drag-handle"></div>
+        <div class="window-header">
+            <h2>links</h2>
+            <button class="back-btn" onclick="closeWindows()">
+            ← back</button>
+        </div>
+        <div class="window-content">
+            <div class="link-list">
+
+    <a href="https://www.instagram.com/k0876011?cnvx=OTlsZHQxdWUycnIx" class="link-card">
+        <img src="instagram.png">
+        <span>Instagram</span>
+    </a>
+
+    <a href="https://whatsapp.com/channel/0029Vb9s5Or0VycDRsF6nA0t" class="link-card">
+        <img src="whatsapp.png">
+        <span>WhatsApp</span>
+    </a>
+
+    <a href="https://youtube.com/@arryarr-q7v?si=qBE5BsGbWTG0fLrM" class="link-card">
+        <img src="youtube.png">
+        <span>YouTube</span>
+    </a>
+
+    <a href="https://www.tiktok.com/@rantbusker010?_r=1&_t=ZS-9CYnSNZ6jiM" class="link-card">
+        <img src="tiktok.png">
+        <span>TikTok</span>
+    </a>
+
+    <a href="https://discord.gg/q7pg3bpF4" class="link-card">
+        <img src="discord.png">
+        <span>Discord</span>
+    </a>
+
+            </div>
+        </div>
+    </div>
+    <div class="window" id="workWindow">
+        <div class="drag-handle"></div>
+        <div class="window-header">
+            <h2>work</h2>
+            <button class="back-btn" onclick="closeWindows()">
+            ← back</button>
+        </div>
+                 
+<div class="window-content">
+
+    <section class="work-section">
+        <h2>TOOLS</h2>
+        <div class="tools">
+            <span>VS Code</span>
+            <span>Ibis Paint</span>
+            <span>Alight Motion</span>
+            <span>CapCut</span>
+            <span>Godot Engine 4</span>
+        </div>
+    </section>
+
+    <section class="work-section">
+        <h2>DEVELOPMENT</h2>
+        <div class="development">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Python</span>
+            <span>JavaScript</span>
+        </div>
+    </section>
+
+    <section class="work-section">
+        <h2>PROJECTS</h2>
+
+        <div class="project-list">
+
+            <div class="project-card">
+                <div class="project-card-top">
+                <h3>To-Do List</h3>
+                <a href="TO-DO-LIST/to.html" target="_blank" class="btn">try it out ↗</a>
+                </div>
+                <p>A feature-rich task manager with CRUD operations, deadlines, progress tracking, and customizable themes.</p>
+            </div>
+
+            <div class="project-card">
+                 <div class="project-card-top">
+                <h3>Calculator</h3>
+                <a href="kalkulator/cal.html" target="_blank" class="btn">launch app ↗</a>
+                </div>
+                <p>A lightweight calculator for everyday arithmetic, combining precise calculations with a clean and responsive interface.</p>
+            </div>
+
+            <div class="project-card">
+                 <div class="project-card-top">
+                <h3>Stopwatch</h3>
+                <a href="StopWatch/stop.html" target="_blank" class="btn">try it out ↗</a>
+                </div>
+                <p>A precision stopwatch with 1/100-second timing, lap tracking, and essential time controls.</p>
+            </div>
+
+            <div class="project-card">
+                 <div class="project-card-top">
+                <h3>Weather App</h3>
+                <a href="weather App/we.html" target="_blank" class="btn">launch app ↗</a>
+                 </div>
+                <p>A weather application designed to present weather information in a simple and intuitive interface.</p>
+            </div>
+
+            <div class="project-card">
+                 <div class="project-card-top">
+                <h3>Merry Christmas I Miss You</h3>
+                 <a href="Marry Christmas I Miss You/imissu.py" target="_blank" class="btn">explore project ↗</a>
+                 </div>
+                <p>A Python-based music project inspired by the warmth and nostalgia of Christmas.</p>
+            </div>
+
+            <div class="project-card">
+                 <div class="project-card-top">
+                <h3>Beautiful</h3>
+                <a href="Beautiful/main.py" target="_blank" class="btn">explore project ↗</a>
+                </div>
+                <p>A small Python music project that brings programming and musical expression together.</p>
+            </div>
+
+        </div>
+
+        <p class="work-note">
+            These are just some of the things I've been working on.
+            I'm always learning, creating, and exploring new ideas.
+        </p>
+    </section>
+
+</div>
+
+    </div>
+    <div class="window" id="faqWindow">
+        <div class="drag-handle"></div>
+        <div class="window-header">
+            <h2>faq</h2>
+            <button class="back-btn" onclick="closeWindows()">
+            ← back</button>
+        </div>
+        <div class="window-content">
+            <details>
+                <summary>who is Serenáde?</summary>
+                <p><u>Serenáde</u> comes from the Italian <em>serenata</em> and Latin <em>serenus</em>, associated with calmness, brightness, and gentle music beneath the evening sky. In classical European tradition, a serenade is a soft outdoor melody performed at dusk, often beneath someone's window as a sincere expression of affection and admiration. To me, it also represents the freedom to move among drifting evening melodies, dancing and leaping between notes as the sun sets. I love that atmosphere—the cool breeze, the gentle warmth of the fading sunlight, and the beauty of the evening. It feels like dancing freely through the music of dusk, expressing my affection through every note for the people I hold dear.</p>
+            </details>
+            <details>
+                <summary>what are you hobbies and interests?</summary>
+                <p>I enjoy exploring different things, from creating something with my own hands to discovering something new. Whether it's experimenting in the kitchen, keeping things tidy, reading, learning, or going out to explore the world, I always find something interesting to do. I also love coding, drawing, and playing games, as they let me express my creativity while having fun.</p>
+            </details>
+            <details>
+                <summary>what tools do you use for creating projects?</summary>
+                <p>I use a variety of tools depending on what I'm creating. For illustration, I work with Ibis Paint, while Alight Motion and CapCut are my go-to apps for video editing, with Wink for visual enhancements. In development, I use Visual Studio Code and Godot Engine 4 to bring my ideas to life. I mainly work on an MSI laptop and a Redmi smartphone, each serving as part of my creative process.</p>
+            </details>
+            <details>
+                <summary>how did you start learing programming</summary>
+                <p>I started learning programming because I often found myself thinking about the future and whether I would be prepared for the challenges ahead. Growing up in a world where financial stability can be difficult to achieve made me realize how important it is to build skills early. My parents have invested a lot in my education, and I don't want their sacrifices to go to waste. So, even while I was still in middle school, I began learning independently with whatever tools and resources I had available, hoping to build a better foundation for my future.</p>
+            </details>
+        </div>
+    </div>
+    <div class="window" id="contactWindow">
+        <div class="drag-handle"></div>
+        <div class="window-header">
+            <h2>contact</h2>
+            <button class="back-btn" onclick="closeWindows()">
+            ← back</button>
+        </div>
+        <div class="window-content">
+            <h2>mail?? ZZzz...</h2>
+            <h3>oh you're here!</h3>
+            <p>have something to say? Feel free to drop me a message. I may be a little sleepy, but I'll be happy to hear from you! whether you have a question, an idea to share, a project in mind, or simply want to say hello, my inbox is always open. I'm always happy to meet new people, hear different perspectives, and connect with others who share similar interests. Feel free to reach out whenever you like. I'll be looking forward to hearing from you!</p>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ahmadnirzamfatahillah@gmail.com" target="_blank">drop me an email!</a>
+        </div>
+    </div>
+    <div class="window" id="starWindow">
+        <div class="drag-handle"></div>
+        <div class="window-header">
+            <h2>go ahead, if you can</h2>
+            <button class="back-btn" onclick="closeWindows()">
+            ← back</button>
+        </div>
+        <div class="window-content">
+            <p>This page is only for someone special. the password? well, you know who to ask. maybe I'll tell you :)</p>
+            <input
+            type="password"
+            id="password"
+            placeholder="enter pasword...">
+            <button id="unlock-btn">unlock</button>
+            <p id="notification"></p>
+        </div>
+    </div>
+    <div class="album-page">
+        <button class="back-btn">back</button>
+        <div class="album-content">
+            <img src="ariana.png">
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
