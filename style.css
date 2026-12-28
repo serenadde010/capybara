@@ -962,7 +962,7 @@ body {
 .album-page .back-btn {
     position: absolute;
     top: 15px;
-    left: 15px;
+    right: 15px;
 
     z-index: 20;
 
