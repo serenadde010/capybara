@@ -857,7 +857,8 @@ body {
 
 .album-stage {
     position: relative;
-    width: 120%;
+    width: 100%;
+    max-width: none;
     aspect-ratio: 9 / 16;
 
     flex-shrink: 0;
